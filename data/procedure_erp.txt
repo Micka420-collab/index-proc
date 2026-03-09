@@ -1,0 +1,10 @@
+Procédure incident ERP E-413
+
+Prérequis sécurité: accès administrateur applicatif.
+
+1. Vérifier le verrouillage de compte après changement mot de passe.
+2. Synchroniser l'annuaire et forcer la reconnexion.
+3. Purger le cache de session.
+4. Vérifier la reprise sur l'environnement de recette.
+
+Escalade: équipe ERP niveau 2.
